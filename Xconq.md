@@ -1,5 +1,3 @@
-Xconq
-
 Xconq is a venerable turn-based strategy game that has been ported to numerous computer systems. Its
 default graphical interface is presently built around Tcl/Tk, but there is a newer SDL version in the
 works, an older pure X-Windows version, versions for old-school Mac and MS-Windows, and even a
